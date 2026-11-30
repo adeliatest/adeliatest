@@ -45,3 +45,4 @@
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
 | **[DestrinchaTech](https://github.com/adeliatest/destrincha_tech)** | Para aqueles dias em que você quer estudar algo novo e rápido na área de tecnologia, mas trava na hora de decidir o que pesquisar. Este projeto gera assuntos de áreas da tecnologia para que você possa estudar. | `HTML5` `CSS3` `JavaScript` `LocalStorage API` `Web Audio API`|
+| **[SquadReport](https://github.com/adeliatest/metricas_qa)** | Criado para estruturar o acompanhamento diário de indicadores de QA e construir histórico comparativo entre sprints. A plataforma consolida métricas da equipe em ciclos de 14 dias e gera relatórios executivos automáticos em Word (.docx) | `HTML5` `CSS3` `JavaScript` `Supabase` `PostgreSQL` `docx.js` `GitHub Actions`|
